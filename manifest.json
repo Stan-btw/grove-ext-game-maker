@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "id": "game-maker",
+  "name": "Game Maker",
+  "description": "2D/3D scene editor, runtime, and web exporter for Grove games (Three.js + ECS)",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-game-maker",
+  "category": "creative",
+  "icon": {
+    "lucide": "Gamepad2",
+    "sfSymbol": "gamecontroller",
+    "emoji": "🕹️"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "game",
+    "maker",
+    "editor",
+    "scene",
+    "three",
+    "ecs",
+    "2d",
+    "3d",
+    "sprite"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab",
+    "register_agent_tools",
+    "read_files",
+    "write_files",
+    "storage"
+  ],
+  "dashboard": {
+    "section": "creative",
+    "label": "Game Maker",
+    "order": 30,
+    "embedded": true,
+    "popoutWindowId": "game-maker"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-game-maker",
+        "title": "Game Maker",
+        "subtitle": "2D/3D scene editor & web game exporter",
+        "keywords": [
+          "game",
+          "maker",
+          "editor",
+          "scene",
+          "three",
+          "ecs"
+        ],
+        "icon": {
+          "emoji": "🕹️"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "game-maker"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "game-maker",
+      "label": "Game Maker",
+      "width": 1280,
+      "height": 840,
+      "singleInstance": true
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
